@@ -5,16 +5,14 @@
 // Pista: Recorre el arreglo sumando cada nota con un bucle for, luego se divide por notas.length
 // para obtener el promedio.
 
-let notas = [6,8,9,8,10]
-let  suma_notas = 0
-let promedio = 0
+let notas = [6, 8, 9, 8, 10];
+let suma_notas = 0;
+let promedio = 0;
 
-
-for (let i = 0; notas.length; i++) {
-    suma_notas = suma_notas
-    notas[i]
+for (let i = 0; i < notas.length; i++) {
+    suma_notas = suma_notas + notas[i]; 
 }
 
-promedio = notas / notas.length
+promedio = suma_notas / notas.length;
 
 console.log(promedio);
